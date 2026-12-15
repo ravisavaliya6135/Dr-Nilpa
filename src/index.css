@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --color-alabaster: #F6F2EC;
+  --color-parchment: #EFE9DF;
+  --color-sand: #DDD4C8;
+  --color-taupe: #B9AA98;
+  --color-stone-muted: #65635D;
+  --color-ink: #222623;
+  --color-botanical: #252A26;
+  --color-botanical-soft: #313832;
+  --color-clay: #9C6B5B;
+  --color-clay-dark: #7E5244;
+  --color-sage: #586A5B;
+  --color-champagne: #D5C4AE;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-alabaster);
+    color: var(--color-ink);
+    scroll-padding-top: 5.5rem;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-serif);
+  }
+
+  button, a, select, input, textarea {
+    outline-color: var(--color-clay);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle warm neutral tone integration for embedded map */
+.clinic-map-frame {
+  filter: sepia(18%) saturate(78%) contrast(96%) brightness(99%);
+  transition: filter 450ms ease;
+}
+
+.clinic-map-frame:hover {
+  filter: sepia(4%) saturate(96%) contrast(100%) brightness(100%);
+}
