@@ -383,7 +383,7 @@ export const GOOGLE_TESTIMONIALS: GoogleTestimonial[] = [
     relativeDate: "9 months ago",
     serviceHighlight: "Skin Care & Home-Care Kits",
     quote:
-      "Dr. Nilpa Patel is extremely good with her patients. She listens calmly and always gives enough time to understand every concern. I have been visiting her clinic for the past 15 years, and my experience has always been excellent.\nI highly recommend her sunscreen lotion and facial kit - both are very eftective and give great results. I am looking forward to trying her other products and services as well.\nI have seen her professional journey over the years. She is very hardworking and always focuses on researching and developing good, natural products suitable for all skin types.\nHer staff is also very well trained, polite, and supportive.\nHighly recommended.",
+      "Dr. Nilpa Patel listens calmly and gives enough time to understand every concern. Visiting her clinic for 15 years, my experience has always been excellent—highly recommend her sunscreen lotion, facial kit, and well-trained, polite staff.",
   },
   {
     id: "review-nilpa-patel",
@@ -392,7 +392,7 @@ export const GOOGLE_TESTIMONIALS: GoogleTestimonial[] = [
     relativeDate: "11 months ago",
     serviceHighlight: "Facial Laser Hair Removal",
     quote:
-      "I’ve been taking laser hair removal treatment for my face at Dr. Nilpa patel cosmetic clinic, and I’m extremely happy with the results. Dr. Nilpa patel is incredibly patient, friendly, and highly knowledgeable. She listens carefully to every concern and explains each step of the treatment in detail, which makes the whole process very comfortable. She is truly professional and ensures you understand everything clearly. I’ve seen amazing results. Thank you so much Dr. Nilpa patel",
+      "I’ve been taking facial laser hair removal at Dr. Nilpa Patel cosmetic clinic and am extremely happy with the amazing results. She is patient, friendly, knowledgeable, and explains each step clearly—making the whole process very comfortable.",
   },
   {
     id: "review-kunjal-pandya",
@@ -401,7 +401,7 @@ export const GOOGLE_TESTIMONIALS: GoogleTestimonial[] = [
     relativeDate: "9 months ago",
     serviceHighlight: "12+ Years · Skin Products & Sunscreen",
     quote:
-      "I am using her products since last 12 years... very happy with Dr Nilpa and her skin products... fan of her sunscreen actually\nAnd Last but not the least...Very friendly staff and environment... way to go Dr Nilpa",
+      "I am using her products since last 12 years—very happy with Dr Nilpa and her skin products, fan of her sunscreen actually. Very friendly staff and environment. Way to go Dr Nilpa!",
   },
 ];
 
